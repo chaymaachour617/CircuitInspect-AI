@@ -1,0 +1,37 @@
+.settings-page{
+
+padding:40px;
+
+}
+
+.page-header{
+
+margin-bottom:35px;
+
+}
+
+.breadcrumb{
+
+color:#94A3B8;
+
+font-size:14px;
+
+}
+
+.page-header h1{
+
+font-size:46px;
+
+margin-top:10px;
+
+}
+
+.page-header p{
+
+margin-top:10px;
+
+font-size:18px;
+
+color:#64748B;
+
+}

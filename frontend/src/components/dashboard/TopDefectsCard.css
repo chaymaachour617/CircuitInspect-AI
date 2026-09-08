@@ -1,0 +1,142 @@
+.top-defects-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 36px;
+
+    margin-top: 30px;
+
+    box-shadow:
+        0 8px 25px rgba(15,23,42,.05);
+
+}
+
+.top-defects-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.top-defects-header h3{
+
+    margin:0;
+
+    font-size:30px;
+
+    color:#0F172A;
+
+}
+
+.top-defects-header p{
+
+    margin-top:8px;
+
+    color:#94A3B8;
+
+}
+
+.report-button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    border:none;
+
+    background:none;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.defects-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+.defect-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.defect-label{
+
+    width:220px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+.progress-container{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.progress-bg{
+
+    flex:1;
+
+    height:14px;
+
+    background:#E2E8F0;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    border-radius:30px;
+
+    transition:width .8s ease;
+
+}
+
+.progress-container span{
+
+    width:40px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+}

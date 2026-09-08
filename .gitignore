@@ -1,0 +1,62 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+cv_env/
+env_detection/
+env_ocr/
+
+# Environment variables
+.env
+
+# ==========================
+# Node
+# ==========================
+frontend/node_modules/
+frontend/dist/
+
+# ==========================
+# YOLO
+# ==========================
+runs/
+
+# Models
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# ==========================
+# Datasets
+# ==========================
+datasets/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OS
+# ==========================
+Thumbs.db
+.DS_Store
+
+# ==========================
+# Logs
+# ==========================
+*.log
+# Keep only the final trained model
+models/last.pt
+models/checkpoints/
+models/exports/
+models/test_directory/
+models/weights/
+
+# Ignore temporary test models
+models/test_model.pt

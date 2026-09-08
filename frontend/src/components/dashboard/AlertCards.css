@@ -1,0 +1,57 @@
+.alerts-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:24px;
+
+margin-top:30px;
+
+}
+
+.alert-card{
+
+display:flex;
+
+gap:20px;
+
+padding:28px;
+
+border-radius:20px;
+
+color:white;
+
+align-items:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.critical{
+
+background:#EF4444;
+
+}
+
+.info{
+
+background:#2563EB;
+
+}
+
+.alert-card h3{
+
+margin:0;
+
+font-size:22px;
+
+}
+
+.alert-card p{
+
+margin-top:8px;
+
+opacity:.9;
+
+}

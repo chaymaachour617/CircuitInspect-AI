@@ -1,0 +1,37 @@
+.document-table{
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.document-table table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+.document-table th{
+
+padding:18px;
+
+text-align:left;
+
+color:#64748B;
+
+}
+
+.document-table td{
+
+padding:18px;
+
+border-top:1px solid #E2E8F0;
+
+}

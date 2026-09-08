@@ -1,0 +1,532 @@
+/* =====================================================
+   CIRCUITINSPECT AI
+   LOGIN PAGE
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    height:100%;
+    font-family:"Inter",sans-serif;
+    background:#F4F7FC;
+}
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.login-page{
+
+    display:flex;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+/* =====================================================
+   LEFT
+===================================================== */
+
+.login-left{
+
+    flex:1.25;
+
+    background:linear-gradient(135deg,#10253F,#17375C);
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    padding:60px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:55px;
+
+}
+
+.logo h2{
+
+    font-size:40px;
+
+    font-weight:700;
+
+}
+
+.logo span{
+
+    color:#58DFFF;
+
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.subtitle{
+
+    color:#8EA8C6;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-size:18px;
+
+    margin-bottom:22px;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+    color:#58DFFF;
+
+}
+
+.description{
+
+    max-width:560px;
+
+    color:#D7E3F3;
+
+    line-height:1.7;
+
+    font-size:20px;
+
+    margin-bottom:45px;
+
+}
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.features{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+.feature{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+}
+
+.feature svg{
+
+    color:#58DFFF;
+
+    margin-top:5px;
+
+}
+
+.feature h3{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:4px;
+
+}
+
+.feature p{
+
+    color:#C7D5E8;
+
+    font-size:18px;
+
+    line-height:1.5;
+
+}
+
+.footer-left{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:50px;
+
+    color:#A7BDD8;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+   RIGHT
+===================================================== */
+
+.login-right{
+
+    flex:0.9;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#F8FAFD;
+
+    padding:40px;
+
+}
+
+/* =====================================================
+   LOGIN CARD
+===================================================== */
+
+.login-form{
+
+    width:100%;
+
+    max-width:460px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+}
+
+.operator{
+
+    color:#64748B;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.login-form h2{
+
+    font-size:52px;
+
+    margin-bottom:15px;
+
+}
+
+.login-form > p{
+
+    color:#64748B;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+.login-form label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:14px;
+
+    padding:0 15px;
+
+    margin-bottom:22px;
+
+    transition:.25s;
+
+}
+
+.input-box:focus-within{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+.input-box svg{
+
+    color:#94A3B8;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    padding:16px 0;
+
+    font-size:16px;
+
+}
+
+.remember{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.remember a{
+
+    text-decoration:none;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+.login-form button{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:17px;
+
+    border-radius:14px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.login-form button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+.secure{
+
+    margin-top:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+}
+
+.secure small{
+
+    color:#94A3B8;
+
+}
+
+.secure p{
+
+    color:#16A34A;
+
+    font-weight:700;
+
+    margin-top:3px;
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:1200px){
+
+.login-page{
+
+flex-direction:column;
+
+height:auto;
+
+overflow:auto;
+
+}
+
+.login-left,
+.login-right{
+
+flex:none;
+
+width:100%;
+
+}
+
+.login-left{
+
+padding:50px;
+
+}
+
+.hero h1{
+
+font-size:48px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.login-left{
+
+padding:35px;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.description{
+
+font-size:17px;
+
+}
+
+.feature h3{
+
+font-size:22px;
+
+}
+
+.feature p{
+
+font-size:15px;
+
+}
+
+.login-right{
+
+padding:20px;
+
+}
+
+.login-form{
+
+padding:30px;
+
+}
+
+.login-form h2{
+
+font-size:40px;
+
+}
+
+}

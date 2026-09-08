@@ -1,0 +1,47 @@
+.settings-cards{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.setting-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:18px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+transition:.25s;
+
+}
+
+.setting-card:hover{
+
+transform:translateY(-4px);
+
+}
+
+.setting-card svg{
+
+color:#2563EB;
+
+margin-bottom:20px;
+
+}
+
+.setting-card p{
+
+margin-top:10px;
+
+color:#64748B;
+
+}

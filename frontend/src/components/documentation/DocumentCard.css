@@ -1,0 +1,51 @@
+.document-cards{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+margin-bottom:30px;
+
+}
+
+.doc-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:18px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+transition:.25s;
+
+}
+
+.doc-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.doc-card svg{
+
+color:#2563EB;
+
+margin-bottom:20px;
+
+}
+
+.doc-card h2{
+
+margin-bottom:10px;
+
+}
+
+.doc-card p{
+
+color:#64748B;
+
+}

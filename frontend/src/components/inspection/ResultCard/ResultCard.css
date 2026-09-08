@@ -1,0 +1,67 @@
+.result-card{
+
+background:white;
+
+padding:30px;
+
+margin-top:25px;
+
+border-radius:22px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.result-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-top:25px;
+
+}
+
+.result-grid div{
+
+background:#F8FAFC;
+
+padding:25px;
+
+border-radius:18px;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.result-grid svg{
+
+color:#2563EB;
+
+}
+
+.result-grid span{
+
+color:#64748B;
+
+}
+
+.result-grid strong{
+
+font-size:28px;
+
+}
+
+.failed{
+
+color:#EF4444;
+
+}

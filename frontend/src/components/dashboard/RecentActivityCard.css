@@ -1,0 +1,217 @@
+.recent-card {
+
+    background: #ffffff;
+
+    border-radius: 24px;
+
+    padding: 32px;
+
+    margin-top: 30px;
+
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+
+    overflow-x: auto;
+
+}
+
+.recent-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:28px;
+
+}
+
+.recent-header h3{
+
+    margin:0;
+
+    font-size:30px;
+
+    color:#0F172A;
+
+}
+
+.recent-header p{
+
+    margin-top:8px;
+
+    color:#94A3B8;
+
+}
+
+.view-all{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:white;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:12px;
+
+    padding:12px 18px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    color:#2563EB;
+
+    transition:.3s;
+
+}
+
+.view-all:hover{
+
+    background:#2563EB;
+
+    color:white;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#F8FAFC;
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-size:13px;
+
+    letter-spacing:1px;
+
+    color:#64748B;
+
+    text-transform:uppercase;
+
+}
+
+tbody tr{
+
+    border-bottom:1px solid #EEF2F7;
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#F8FBFF;
+
+}
+
+td{
+
+    padding:20px 18px;
+
+    vertical-align:middle;
+
+    color:#334155;
+
+}
+
+td strong{
+
+    display:block;
+
+    color:#0F172A;
+
+}
+
+td span{
+
+    display:block;
+
+    margin-top:4px;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+}
+
+.blue{
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+}
+
+.status.Conforme{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.Non\ conforme{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+.status.À\ vérifier{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+tbody svg{
+
+    color:#94A3B8;
+
+    cursor:pointer;
+
+}
+
+tbody svg:hover{
+
+    color:#2563EB;
+
+}

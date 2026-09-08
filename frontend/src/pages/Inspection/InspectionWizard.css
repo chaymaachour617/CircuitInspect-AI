@@ -1,0 +1,144 @@
+/* =====================================================
+   INSPECTION WIZARD — STEP NAVIGATION
+===================================================== */
+
+/* Done step circle */
+.circle.done {
+  background: #16A34A;
+  color: white;
+}
+
+/* Step connector line */
+.stepper {
+  position: relative;
+}
+
+/* Step content wrapper */
+.wizard-step-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Info box at top of each step */
+.wizard-info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 14px;
+  padding: 18px 22px;
+}
+
+.wizard-info-box h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E3A5F;
+  margin-bottom: 4px;
+}
+
+.wizard-info-box p {
+  font-size: 14px;
+  color: #3B5F8A;
+  line-height: 1.55;
+}
+
+/* Form fields for step 1 */
+.wizard-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.wizard-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wizard-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.wizard-field input,
+.wizard-field select {
+  padding: 11px 14px;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #1E293B;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #F8FAFC;
+}
+
+.wizard-field input:focus,
+.wizard-field select:focus {
+  border-color: #2563EB;
+  background: white;
+}
+
+/* Navigation buttons */
+.wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+  padding-bottom: 16px;
+}
+
+.wizard-btn-prev,
+.wizard-btn-next {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.wizard-btn-prev {
+  background: #F1F5F9;
+  color: #475569;
+}
+
+.wizard-btn-prev:hover:not(:disabled) {
+  background: #E2E8F0;
+  color: #1E293B;
+}
+
+.wizard-btn-prev:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.wizard-btn-next {
+  background: #2563EB;
+  color: white;
+  box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+}
+
+.wizard-btn-next:hover {
+  background: #1D4ED8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37,99,235,0.35);
+}
