@@ -258,7 +258,7 @@ Coming soon.
 
 # 👩‍💻 Author
 
-**Oumaima Achour**
+**chayma Achour**
 
 ICT Engineering Student – SUP'COM
 
